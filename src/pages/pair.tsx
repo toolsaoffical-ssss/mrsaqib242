@@ -1315,20 +1315,6 @@ export default function PairPage() {
               <span>Create Your Own Bot</span>
             </a>
             <a
-              href="/referral"
-              className="px-3.5 py-1.5 rounded-xl text-xs font-extrabold text-amber-900 bg-amber-100 hover:bg-amber-200 border border-amber-300 shadow-xs flex items-center gap-1.5 transition active:scale-95"
-            >
-              <i className="fa-solid fa-gift text-[11px] text-amber-700"></i>
-              <span>Referral Giveaway</span>
-            </a>
-            <a
-              href="/referral#leaderboard"
-              className="px-3.5 py-1.5 rounded-xl text-xs font-extrabold text-white bg-gradient-to-r from-blue-600 via-sky-500 to-teal-500 shadow-sm hover:opacity-95 flex items-center gap-1.5 transition active:scale-95"
-            >
-              <i className="fa-solid fa-trophy text-[11px]"></i>
-              <span>Live Leaderboard</span>
-            </a>
-            <a
               href="https://www.mrsaqib.me"
               target="_blank"
               rel="noopener noreferrer"
@@ -1778,19 +1764,19 @@ export default function PairPage() {
         </section>
 
         {/* =================================================================== */}
-        {/* 2.5 GIVEAWAY LEADERBOARD & REFERRAL LINK GENERATOR CTA              */}
+        {/* 2.5 CUSTOM BOT BUILDER CTA (SIGMA MD MINI)                          */}
         {/* =================================================================== */}
-        <section className="glass-slab p-4 sm:p-5 border border-sky-200/80 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-white/90 via-sky-50/80 to-emerald-50/80">
+        <section className="glass-slab p-4 sm:p-5 border border-emerald-200/80 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-white/90 via-emerald-50/70 to-sky-50/80">
           <div className="min-w-0">
-            <div className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-amber-700 mb-0.5">
-              <i className="fa-solid fa-trophy"></i>
-              <span>LIVE REFERRAL GIVEAWAY · PKR 1,000 PRIZE POOL</span>
+            <div className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-emerald-700 mb-0.5">
+              <i className="fa-solid fa-robot"></i>
+              <span>SIGMA MD MINI · CUSTOM BOT BUILDER</span>
             </div>
             <h3 className="text-sm sm:text-base font-extrabold text-slate-900">
-              Apna Free Referral Link Banayein &amp; Har Friend Connection Par +1 Point Jeetein
+              Apna Custom Name &amp; Branding Wala WhatsApp Bot Banayein
             </h3>
             <p className="text-[11px] sm:text-xs text-slate-600 mt-0.5">
-              Zero signup required — apna username claim karein aur friends ko Mini ya Main Bot link karwayein.
+              Zero coding ya VPS — 1 click mein apna custom Sigma MD Mini WhatsApp bot deploy karein.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 shrink-0 w-full sm:w-auto">
@@ -1803,14 +1789,6 @@ export default function PairPage() {
               <i className="fa-solid fa-robot text-xs"></i>
               <span>Create Your Own Bot</span>
               <i className="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
-            </a>
-            <a
-              href="/referral"
-              className="w-full sm:w-auto px-5 py-2.5 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:opacity-95 text-white font-black text-xs sm:text-sm shadow-md shadow-amber-500/20 flex items-center justify-center gap-2 shrink-0 transition active:scale-95"
-            >
-              <i className="fa-solid fa-gift text-xs"></i>
-              <span>Open Referral Giveaway</span>
-              <i className="fa-solid fa-arrow-right text-[11px]"></i>
             </a>
           </div>
         </section>

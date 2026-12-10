@@ -80,6 +80,11 @@ const nextConfig = {
         destination: '/web-developer-gojra',
         permanent: true,
       },
+      {
+        source: '/saqib-bot',
+        destination: '/bot',
+        permanent: true,
+      },
     ];
   },
 

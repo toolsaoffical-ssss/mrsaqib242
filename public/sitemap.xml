@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.mrsaqib.me/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -48,19 +48,8 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.mrsaqib.me/saqib-bot</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://www.mrsaqib.me/saqib-md-preview.jpg</image:loc>
-      <image:title>Saqib Bot (MR SAQIB MD) — Official 24/7 WhatsApp Bot</image:title>
-      <image:caption>Saqib Bot multi-device cloud WhatsApp bot by Muhammad Saqib (mrsaqib242)</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.mrsaqib.me/bot</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -68,12 +57,6 @@
       <image:title>Free 24/7 WhatsApp Bot — Instant Pairing Code &amp; QR (Saqib MD)</image:title>
       <image:caption>Free multi-device WhatsApp Bot online across 123 cloud nodes with 8-digit pairing code by Muhammad Saqib</image:caption>
     </image:image>
-  </url>
-  <url>
-    <loc>https://www.mrsaqib.me/referral</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.mrsaqib.me/press</loc>
